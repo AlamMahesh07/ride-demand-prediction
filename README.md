@@ -46,7 +46,6 @@ ride_demand_prediction.ipynb   main notebook (code, charts, results)
 images/                        all charts and dashboard.png
 results/                       model comparison and top zones by time of day
 data/                          hourly demand table (raw trips download automatically)
-docs/INTERVIEW_WALKTHROUGH.md  how to explain this project
 ```
 
 ## Limitations and next steps
