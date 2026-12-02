@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Baseline (same hour last week),10.799,18.996,0.949
+Ridge Regression,11.071,18.296,0.953
+Gradient Boosting,9.32,16.069,0.964

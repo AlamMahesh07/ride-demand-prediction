@@ -1,0 +1,16 @@
+block,Zone,pred
+Night 0-5,East Village,129.0
+Night 0-5,West Village,85.0
+Night 0-5,Lower East Side,82.0
+Morning 6-11,Upper East Side North,227.0
+Morning 6-11,Upper East Side South,204.0
+Morning 6-11,Penn Station/Madison Sq West,192.0
+Afternoon 12-16,Upper East Side South,382.0
+Afternoon 12-16,Upper East Side North,364.0
+Afternoon 12-16,Midtown Center,335.0
+Evening 17-20,Midtown Center,385.0
+Evening 17-20,Upper East Side South,350.0
+Evening 17-20,Upper East Side North,288.0
+Late 21-23,JFK Airport,276.0
+Late 21-23,Lincoln Square East,233.0
+Late 21-23,Midtown Center,227.0
